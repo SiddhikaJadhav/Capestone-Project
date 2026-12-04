@@ -1,0 +1,17 @@
+# Large source and generated data
+data/*.csv
+*.csv
+*.csv.gz
+*.gz
+
+# Notebook checkpoints and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
